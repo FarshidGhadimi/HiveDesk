@@ -1,0 +1,10 @@
+bin/
+*.exe
+*.zip
+*.jsonl
+*.xlsx
+*.partial/
+HiveDesk_*/
+SHA256SUMS.txt
+Evidence-*
+Task-*.xml
