@@ -1,5 +1,7 @@
 # HiveDesk
 
+[![License MIT](https://img.shields.io/badge/license-MIT-007C78.svg)](LICENSE)
+
 **Windows evidence collection for incident response and forensic triage**
 
 Collect local Windows records, compare sources and trace each reported gap to the file or registry path involved. HiveDesk writes Excel workbooks and line-oriented JSON without requiring Microsoft Excel.
@@ -95,4 +97,10 @@ Run these commands from the repository root in Windows PowerShell with .NET Fram
 
 Find the executables in bin\x64 and bin\x86. The tests exercise synthetic reports for all five modes, error parity, data splitting, duplicate registrations, XML export and worksheet structure. Tests also read local system metadata and remove their temporary test cases. Validate live acquisition separately on representative systems.
 
-Maintained by [Farshid Ghadimi](https://github.com/FarshidGhadimi). See [Octicons-LICENSE.txt](Octicons-LICENSE.txt) for the GitHub mark.
+## License
+
+Copyright (c) 2026 [Farshid Ghadimi](https://github.com/FarshidGhadimi).
+
+HiveDesk is available under the [MIT License](LICENSE), including the original source and binaries of [v1.0.0](https://github.com/FarshidGhadimi/HiveDesk/releases/tag/v1.0.0). You may use, modify and redistribute it, including commercially. Include the copyright and permission notice with copies or substantial portions of the software.
+
+The GitHub mark is covered by the separate [Octicons notice](Octicons-LICENSE.txt). Keep that notice when redistributing the embedded icon.
